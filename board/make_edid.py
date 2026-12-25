@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Write a 128-byte EDID 1.3 block describing one 1920x1080 60 Hz mode (the CEA-861 timing).
 
 The board's HDMI output is forced on when nothing is plugged in (or when a capture card holds

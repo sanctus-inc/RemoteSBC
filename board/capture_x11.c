@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 /*
  * screenserve's X11 source: the X server reports changed rectangles (DAMAGE, raw rectangles), so nothing is read
  * while the screen is still; a box is read through shared memory (MIT-SHM), with no copy through the X socket; the

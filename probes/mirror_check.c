@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 /* Correctness check for screenserve's frames: connects as a viewer, rebuilds the screen from the tiles it receives,
  * then, once the stream has been quiet for a second, reads the real screen with XGetImage and compares every pixel.
  * Prints the count of differing pixels and exits 0 only when there are none. Run on the board while the screen

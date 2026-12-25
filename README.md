@@ -1,5 +1,7 @@
 # RemoteSBC
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 A keyboard, video and mouse console for a single-board computer, run from a desktop machine. The viewer is a
 window on your desktop: it shows the board's screen and sends your keyboard and mouse to it, with VirtualBox-style
 capture (focus the window to send the keyboard, click to send the mouse too, press Right Ctrl alone to release
@@ -190,5 +192,6 @@ with a message otherwise.
 
 ## Licence
 
-MIT, see `LICENSE`. The glyphs in `viewer/font.h` are rendered from DejaVu Sans, whose fonts are free under the
-Bitstream Vera and DejaVu licence.
+MIT + No Capture License (MITNC-1.1), see [`LICENSE`](LICENSE) (free for commercial and non-commercial use by
+anyone other than Excluded Parties; source-available, not OSI Open Source). The glyphs in `viewer/font.h` are
+rendered from DejaVu Sans, whose fonts are free under the Bitstream Vera and DejaVu licence.

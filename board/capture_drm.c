@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 /*
  * screenserve's DRM source: the framebuffer the display controller is showing, read directly. It needs no display
  * server, so it shows the text console and any desktop (X11 or Wayland) alike.

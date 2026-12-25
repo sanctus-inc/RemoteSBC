@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 /* How often the X server delivers a vblank to Present clients (compositors, GTK) on this board.
  * Asks for a notification at the next MSC (frame counter) ten times and prints the interval.
  * With the display pipe running it is the refresh period (16.7 ms at 60 Hz); with no CRTC

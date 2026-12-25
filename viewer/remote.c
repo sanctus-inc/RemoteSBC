@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 /* remotesbc: SDL window showing the board's HDMI capture, forwarding this
  * machine's mouse and keyboard to a uinput daemon on the board.
  *

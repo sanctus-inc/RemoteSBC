@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Inject remote mouse/keyboard events into /dev/uinput.
 
 Listens on TCP for a tiny binary protocol and replays each event through the

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 /*
  * Where screenserve's pixels come from. A source knows the screen's size, which tiles changed, how to read a box of
  * pixels as 32-bit BGRX, and, if it can, where the pointer is and what it looks like. Everything else (tiles, the

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 /* Latency target for screen/probes/latency.py. Grabs the keyboard and shows a window of the given size whose
  * colour flips on every key press, so a key sent to uinputd changes known pixels. With --animate it flips as fast
  * as X takes the draws instead, for the frame-rate and bandwidth measurement.

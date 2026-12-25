@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Writes font.h: DejaVu Sans glyphs for ASCII 32-126 as 8-bit coverage bitmaps, for the status bar (no SDL_ttf).
   python3 make_font.py [TTF] [PX] > font.h"""
 import sys
